@@ -1,16 +1,26 @@
 #1
-a = float(input('enter the elength of the first leg:'))
-b = float(input('enter the length of the second leg:'))
+sentence = "Python is an interesting programming language"
 
-h = ((a ** 2) + (b ** 2)) ** 0.5
-s = (a * b) / 2
+print(len(sentence))
+print(sentence[0:10])
+print(sentence[-10:])
+print(sentence.replace("interesting","powerful"))
+print(sentence.upper())
+print(sentence.lower())
 
-print(f'Hypotenuse:{h}\nArea:{s}')
+#2
+name = input('name:')
+surname = input('surname:')
+age = int(input('age:'))
+city = input('city:')
+favorite_language = input('favorite language:')
+hobby = input('your hobby:')
 
-#2 
-seconds = int(input('enter the number of seconds:'))
-hour = (seconds // 3600)
-minutes = (seconds % 3600) // 60
-remaining_seconds = seconds % 60
-
-print(f'{hour}:{minutes}:{remaining_seconds}')
+print('========== MY PROFILE ==========')
+print(f'\nName: {name}')
+print(f'Surname: {surname}')
+print(f'Age: {age}')
+print(f'City: {city}')
+print(f'Favorite programming language: {favorite_language}')
+print(f'Hobby: {hobby}')
+print('\n================================')
