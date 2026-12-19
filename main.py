@@ -1,26 +1,53 @@
 #1
-sentence = "Python is an interesting programming language"
+weight = float(input("enter your weiht(kg):"))
+height = float(input("ener you height(m):"))
 
-print(len(sentence))
-print(sentence[0:10])
-print(sentence[-10:])
-print(sentence.replace("interesting","powerful"))
-print(sentence.upper())
-print(sentence.lower())
+bmi = weight / (height ** 2)
+
+if bmi < 19:
+    print("underweight")
+elif 19 <= bmi <= 25:
+    print("normalweight")
+else:
+    print("overweight")
 
 #2
-name = input('name:')
-surname = input('surname:')
-age = int(input('age:'))
-city = input('city:')
-favorite_language = input('favorite language:')
-hobby = input('your hobby:')
+a = float(input("enter the first number:"))
+b = float(input("enter the second number:"))
+operator = input("enter the mathematical operator you want to use:")
 
-print('========== MY PROFILE ==========')
-print(f'\nName: {name}')
-print(f'Surname: {surname}')
-print(f'Age: {age}')
-print(f'City: {city}')
-print(f'Favorite programming language: {favorite_language}')
-print(f'Hobby: {hobby}')
-print('\n================================')
+
+
+if operator == "+":
+    print(a + b)
+elif operator == "-":
+    print(a - b)
+elif operator == "*":
+    print(a * b)
+elif operator == "/":
+    print(a / b)
+elif operator == "//":
+    print(a // b)
+elif operator == "%":
+    print(a % b)
+else:
+    print("invalid operator")
+
+
+
+#3
+num1 = float(input("enter the first numebr:"))
+num2 = float(input("enter the second number:"))
+num3 = float(input("enter the third number:"))
+
+if num1 == num2 or num2 == num3 or num1 == num3:
+    print("two of three numbers are same.the number must be different")
+else:
+    max_num = None
+    if num1 > num2 and num1 > num3:
+        max_num = num1
+    elif num2 > num1 and num2 > num3:
+        max_num = num2
+    elif num3 > num1 and num3 > num2:
+        max_num = num3
+    print(f"the greatest num is {max_num}")
