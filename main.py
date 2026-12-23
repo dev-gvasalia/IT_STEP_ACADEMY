@@ -1,5 +1,5 @@
 #1
-num = int(input('enter teh number:'))
+num = int(input('enter the number:'))
 result = 1
 
 if num < 0 :
