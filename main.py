@@ -1,53 +1,56 @@
 #1
-weight = float(input("enter your weiht(kg):"))
-height = float(input("ener you height(m):"))
+num = int(input('enter teh number:'))
+result = 1
 
-bmi = weight / (height ** 2)
-
-if bmi < 19:
-    print("underweight")
-elif 19 <= bmi <= 25:
-    print("normalweight")
+if num < 0 :
+    print('the number should not be negative')
+elif num == 0 :
+    result = 1
 else:
-    print("overweight")
+    for i in range(1,num+1):
+        result *= i
+
+    print(f'factorial of {num}: {result}')
 
 #2
-a = float(input("enter the first number:"))
-b = float(input("enter the second number:"))
-operator = input("enter the mathematical operator you want to use:")
 
+import random
 
+x = random.randint(1,100)
+lives = 5
 
-if operator == "+":
-    print(a + b)
-elif operator == "-":
-    print(a - b)
-elif operator == "*":
-    print(a * b)
-elif operator == "/":
-    print(a / b)
-elif operator == "//":
-    print(a // b)
-elif operator == "%":
-    print(a % b)
+while lives > 0:
+    guess = int(input('guess teh number between 1-100:'))
+    if guess == x:
+        print("correct! you won!")
+        break
+    else:
+        lives -= 1
+
+        if guess > x:
+            print("your guess is greater than the number,pick smaller")
+        else:
+            print("your guess is smaller than the number,pick greater")
 else:
-    print("invalid operator")
-
+    print("you lose!you have used all attempts")
 
 
 #3
-num1 = float(input("enter the first numebr:"))
-num2 = float(input("enter the second number:"))
-num3 = float(input("enter the third number:"))
+price = 50
 
-if num1 == num2 or num2 == num3 or num1 == num3:
-    print("two of three numbers are same.the number must be different")
-else:
-    max_num = None
-    if num1 > num2 and num1 > num3:
-        max_num = num1
-    elif num2 > num1 and num2 > num3:
-        max_num = num2
-    elif num3 > num1 and num3 > num2:
-        max_num = num3
-    print(f"the greatest num is {max_num}")
+print("service costs 50 lari")
+
+while price > 0:
+    money = int(input("put your money here,the machine only accepts 5,10 and 20 lari banknots:"))
+
+    if money != 5 and money != 10 and money != 20:
+        print("the banknot is not valid")
+    else:
+        if money > price:
+            money -= price
+            price = 0
+            print(f"you have {money} lari left")
+        else:
+            price -= money
+            print(f"{money} lari is payed,you have {price} lari left to pay")
+print("purchased succsesfuly")
